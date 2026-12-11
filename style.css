@@ -1,0 +1,33 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    font-family: sans-serif;
+    max-width: 600px;
+    margin: 20px auto;
+    padding: 20px;
+}
+
+form {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.checkboxZeile {
+    display: flex;
+    align-items: center;
+    gap: 5px;
+}
+
+#ergebnisBox:not(:empty) {
+    margin-top: 25px;
+    padding: 5px;
+    border: 1px solid #ccc;
+    border-radius: 15px;
+}
+
+#aufgabenTitel:not(:empty) {
+    margin-top: 25px;
+}
